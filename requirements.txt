@@ -1,0 +1,3 @@
+PySide6-Essentials>=6.7.0
+numpy>=1.26.0
+psutil>=5.9.0
